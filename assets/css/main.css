@@ -3470,37 +3470,38 @@ Overlay
     background: var(--color-primary); }
     .xb-about-content-item .xb-item--year h2 {
       font-weight: 600;
-      font-size: 380px;
-      color: #f0ede5;
-      line-height: 1;
-      overflow: hidden;
-      margin-top: -43px;
-      white-space: nowrap;
+      font-size: 110px;
+      color: #fff;
+      line-height: 1.05;
+      overflow: visible;
+      margin-top: 0;
+      padding: 18px 34px;
+      white-space: normal;
       text-transform: uppercase; }
       .xb-about-content-item .xb-item--year h2 a {
         color: currentColor; }
       @media only screen and (max-width: 1600px) {
         .xb-about-content-item .xb-item--year h2 {
-          font-size: 340px; } }
+          font-size: 100px; } }
       @media only screen and (min-width: 1200px) and (max-width: 1500px) {
         .xb-about-content-item .xb-item--year h2 {
-          font-size: 296px;
-          margin-top: -35px; } }
+          font-size: 92px;
+          margin-top: 0; } }
       @media only screen and (min-width: 1200px) and (max-width: 1300px) {
         .xb-about-content-item .xb-item--year h2 {
-          font-size: 250px;
-          margin-top: -28px; } }
+          font-size: 84px;
+          margin-top: 0; } }
       @media (max-width: 1199px) {
         .xb-about-content-item .xb-item--year h2 {
-          margin-top: -25px;
-          font-size: 200px; } }
+          margin-top: 0;
+          font-size: 76px; } }
       @media (max-width: 991px) {
         .xb-about-content-item .xb-item--year h2 {
-          font-size: 124px;
-          margin-top: -10px; } }
+          font-size: 64px;
+          margin-top: 0; } }
       @media (max-width: 767px) {
         .xb-about-content-item .xb-item--year h2 {
-          font-size: 90px; } }
+          font-size: 44px; } }
   .xb-about-content-item .xb-item--box {
     gap: 20px;
     align-items: start;
@@ -3560,10 +3561,11 @@ Overlay
         height: 116%; } }
   .xb-about-year-item h2 {
     font-weight: 600;
-    font-size: 125px;
+    font-size: 20px;
     line-height: 30%;
-    line-height: 1;
-    color: #b7b7b7;
+    line-height: 1.25;
+    text-align: center;
+    color: #555555;
     letter-spacing: -0.02em;
     -webkit-transition: 0.3s;
     -o-transition: 0.3s;
@@ -3571,16 +3573,16 @@ Overlay
     text-transform: uppercase; }
     @media only screen and (min-width: 1200px) and (max-width: 1500px) {
       .xb-about-year-item h2 {
-        font-size: 100px; } }
+        font-size: 19px; } }
     @media (max-width: 1199px) {
       .xb-about-year-item h2 {
-        font-size: 62px; } }
+        font-size: 18px; } }
     @media (max-width: 991px) {
       .xb-about-year-item h2 {
-        font-size: 48px; } }
+        font-size: 17px; } }
     @media (max-width: 767px) {
       .xb-about-year-item h2 {
-        font-size: 26px; } }
+        font-size: 15px; } }
 
 .xb-about-year-nav {
   padding-top: 150px; }
@@ -5037,7 +5039,7 @@ Overlay
       font-size: 55px;
       line-height: 164%;
       line-height: 1.1;
-      color: #848282;
+      color: #d8d8d8;
       letter-spacing: -0.02em;
       -webkit-transition: 0.3s;
       -o-transition: 0.3s;
@@ -10507,18 +10509,17 @@ Overlay
     text-align: center;
     flex-direction: column;
     justify-content: center;
-    padding: 52px 0;
-    margin-left: -86px;
+    padding: 52px 18px;
+    margin-left: -30px;
     background: var(--color-white);
-    border-right: 1px solid #ced1be;
-    clip-path: polygon(15% 0, 100% 0, 100% 100%, 50% 100%, 0 102%, 0 22%); }
+    border-right: 1px solid #ced1be; }
     @media (max-width: 1199px) {
       .xb-blog-img-box .xb-item--date {
         padding: 32px 0;
         max-width: 152px; } }
     @media (max-width: 991px) {
       .xb-blog-img-box .xb-item--date {
-        margin-left: -50px; } }
+        margin-left: -30px; } }
     @media (max-width: 767px) {
       .xb-blog-img-box .xb-item--date {
         padding: 20px 10px; } }
@@ -12245,18 +12246,18 @@ Overlay
   font-size: 20px; }
 
 .xb_text_invert > div {
-  background-image: linear-gradient(to right, #fff 50%, #999 50%);
+  background-image: linear-gradient(to right, #fff 50%, rgba(255, 255, 255, 0.7) 50%);
   background-size: 200% 100%;
   background-position: 100%;
   color: transparent;
   background-clip: text;
   -webkit-background-clip: text; }
 .xb_text_invert.invert-black-clr > div {
-  background-image: linear-gradient(to right, #fff 50%, #343436 50%); }
+  background-image: linear-gradient(to right, #fff 50%, rgba(255, 255, 255, 0.7) 50%); }
 .xb_text_invert.invert-dark-clr > div {
-  background-image: linear-gradient(to right, #fff 50%, rgba(255, 255, 255, 0.5) 50%); }
+  background-image: linear-gradient(to right, #fff 50%, rgba(255, 255, 255, 0.75) 50%); }
 .xb_text_invert.invert-white-clr > div {
-  background-image: linear-gradient(to right, #1b1b22 50%, rgba(27, 27, 34, 0.5) 50%); }
+  background-image: linear-gradient(to right, #1b1b22 50%, rgba(27, 27, 34, 0.8) 50%); }
 .xb_text_invert.invert-blue-clr > div {
   background-image: linear-gradient(to right, #183a4f 50%, rgba(24, 58, 79, 0.7) 50%); }
 .xb_text_invert.invert-sky-clr > div {
@@ -12656,22 +12657,22 @@ body .mfp-wrap .mfp-container .mfp-content .mfp-close:hover::before, body .mfp-w
   position: relative; }
   .xb-hero-heading .title {
     font-weight: 700;
-    font-size: 465px;
+    font-size: 395px;
     line-height: 1;
     color: #e6e8da;
     margin-left: -15px;
     letter-spacing: -0.06em; }
     @media only screen and (max-width: 1600px) {
       .xb-hero-heading .title {
-        font-size: 455px;
+        font-size: 380px;
         margin-left: -20px; } }
     @media only screen and (min-width: 1200px) and (max-width: 1500px) {
       .xb-hero-heading .title {
-        font-size: 385px;
+        font-size: 330px;
         margin-left: -15px; } }
     @media only screen and (min-width: 1200px) and (max-width: 1300px) {
       .xb-hero-heading .title {
-        font-size: 336px; } }
+        font-size: 300px; } }
     @media (max-width: 1199px) {
       .xb-hero-heading .title {
         margin-left: -10px;
@@ -14956,3 +14957,150 @@ body .mfp-wrap .mfp-container .mfp-content .mfp-close:hover::before, body .mfp-w
 .mega-menu-title{font-family:"Oswald",sans-serif;font-size:18px;font-weight:500;color:#181818;margin-bottom:12px;text-transform:uppercase}
 .mega-menu .list-unstyled li a{font-size:16px;color:#333;line-height:2}
 .mega-menu .list-unstyled li a:hover{color:#ff3d00}
+
+/* ==========================================================================
+   NATCOR CONTRAST & ACCESSIBILITY FIXES — 2026-11-29
+   Live browser audit found dark text on dark backgrounds across the
+   homepage. These overrides force readable light text on every dark
+   section without changing the template layout. They sit last in the
+   file so they win over the template rules.
+   ========================================================================== */
+
+/* --- Visible keyboard focus, site-wide --- */
+:focus-visible {
+  outline: 3px solid #ff3d00;
+  outline-offset: 2px; }
+.footer a:focus-visible,
+.service a:focus-visible,
+.project a:focus-visible,
+.process a:focus-visible,
+.testimonial a:focus-visible,
+.cta a:focus-visible {
+  outline-color: #fff; }
+
+/* --- HERO (orange #ff3d00): nav + phone bold & larger; text never lost
+   against the black scaffolding silhouette --- */
+.header-area .main-menu > ul > li > a {
+  font-weight: 700;
+  font-size: 17px;
+  color: #1b1b22; }
+.header-area .header-contact-btn a .number {
+  font-weight: 700;
+  font-size: 18px;
+  color: #1b1b22; }
+.xb-hero-item .title,
+.xb-hero-item .content {
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.55); }
+.xb-hero-heading .xb-signager-img img {
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.35)); }
+
+/* --- SERVICES (bg #181818): detail list + buttons always light --- */
+.xb-service-content .xb-item--list li {
+  color: #e8e8e8 !important; }
+.service .construction-btn.border-btn,
+.project .construction-btn.border-btn {
+  background: var(--color-primary);
+  border-color: var(--color-primary); }
+.service .construction-btn.border-btn .text,
+.project .construction-btn.border-btn .text {
+  color: #fff; }
+.xb-service-item .xb-heading .xb-title a {
+  color: inherit; }
+
+/* --- PROCESS: step numbers readable on photo / orange / black cards --- */
+.xb-process-item .xb-item--number {
+  color: #fff;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.85); }
+.xb-process-item:nth-child(2) .xb-item--number {
+  color: #1b1b22;
+  text-shadow: none; }
+.xb-process-item .xb-item--title,
+.xb-process-item .xb-item--content {
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.6); }
+
+/* --- RECENT PROJECTS (bg #181818): white text, stronger tag pills,
+   solid buttons, and a clearly separated bottom card --- */
+.xb-project-content .xb-item--title,
+.xb-project-content .xb-item--content {
+  color: #fff;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6); }
+.xb-project-content .xb-item--tag li a {
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+  border-color: rgba(255, 255, 255, 0.55); }
+.xb-project-bottom-item {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45); }
+.xb-project-bottom-content .xb-number {
+  font-size: 28px;
+  line-height: 1.1;
+  color: #1b1b22; }
+.xb-project-bottom-content .xb-content {
+  font-size: 18px;
+  line-height: 1.25;
+  color: #1b1b22; }
+.xb-project-btn .construction-btn,
+.xb-blog-btn .construction-btn {
+  background: var(--color-primary); }
+.xb-project-btn .construction-btn .text,
+.xb-blog-btn .construction-btn .text {
+  color: #fff; }
+
+/* --- TESTIMONIALS: the quote sits on a solid white card — keep dark
+   text on it, but make the card unmistakable and the text darker --- */
+.xb-testimonial-item .xb-item--inner {
+  background: #fff;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35); }
+.xb-testimonial-item .xb-item--content {
+  color: #1b1b22; }
+.xb-testimonial-item .xb-item--name {
+  color: #1b1b22; }
+.xb-testimonial-item .xb-item--desig {
+  color: #4a4a4a;
+  font-weight: 600; }
+
+/* --- CTA (dark photo/video bg): script line + button separation --- */
+.xb-cta-wrap .xb-img img {
+  filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.9)); }
+.cta .construction-btn {
+  background: var(--color-primary); }
+.cta .construction-btn .text {
+  color: #fff; }
+
+/* --- FOOTER (bg #181818): every line of text light, no exceptions --- */
+.footer .xb-footer-left .sec-title .title {
+  color: #fff !important; }
+.footer .xb-widget-title {
+  color: #fff; }
+.footer .xb-footer_widget .xb-list li,
+.footer .xb-footer_widget .xb-list li a {
+  color: #d8d8d8; }
+.footer .xb-footer_widget .xb-list li a:hover {
+  color: var(--color-primary); }
+.footer .xb-social-media .xb-list li a span {
+  color: #d8d8d8; }
+.footer .xb-footer_bottom p,
+.footer .xb-footer_bottom p a {
+  color: #b5b5b5; }
+.footer .ar-footer-left .xb-content {
+  color: #d8d8d8; }
+.footer .construction-btn {
+  background: var(--color-primary); }
+.footer .construction-btn .text {
+  color: #fff; }
+
+/* --- BLOG: date block never clipped; arrow links read as buttons --- */
+.xb-blog-img-box .xb-item--date h2,
+.xb-blog-img-box .xb-item--date h3 {
+  color: #1b1b22; }
+.xb-blog-content .xb-item--arrow {
+  background: var(--color-primary);
+  border-radius: 100%; }
+.xb-blog-content .xb-item--arrow .xb-arrow img {
+  filter: none; }
+
+/* --- "View more" buttons anywhere: always solid orange, white text --- */
+.thm-btn.construction-btn:not(.construction-btn--black) {
+  background: var(--color-primary); }
+.thm-btn.construction-btn .text {
+  color: #fff; }
