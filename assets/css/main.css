@@ -121,7 +121,7 @@ select {
   -webkit-appearance: none;
   -moz-appearance: none;
   appearance: none;
-  background-image: url(assets/img/icon/select-arrow.png);
+  background-image: url(../img/icon/select-arrow.png);
   background-position: calc(100% - 10px) 50%;
   background-repeat: no-repeat;
   padding-right: 20px;
@@ -3471,7 +3471,7 @@ Overlay
     .xb-about-content-item .xb-item--year h2 {
       font-weight: 600;
       font-size: 110px;
-      color: #fff;
+      color: #1b1b22;
       line-height: 1.05;
       overflow: visible;
       margin-top: 0;
@@ -3555,7 +3555,7 @@ Overlay
     -webkit-transition: 0.3s;
     -o-transition: 0.3s;
     transition: 0.3s;
-    background: var(--color-black); }
+    background: var(--color-primary); }
     @media (max-width: 767px) {
       .xb-about-year-item::before {
         height: 116%; } }
@@ -3565,7 +3565,7 @@ Overlay
     line-height: 30%;
     line-height: 1.25;
     text-align: center;
-    color: #555555;
+    color: #1b1b22;
     letter-spacing: -0.02em;
     -webkit-transition: 0.3s;
     -o-transition: 0.3s;
@@ -3598,7 +3598,7 @@ Overlay
         .xb-about-year-nav .swiper-slide-thumb-active .xb-about-year-item::before {
           width: 104%; } }
     .xb-about-year-nav .swiper-slide-thumb-active .xb-about-year-item h2 {
-      color: var(--color-white); }
+      color: #1b1b22; }
 
 .about-slide-btn > div {
   height: 48px;
@@ -13383,7 +13383,7 @@ body .mfp-wrap .mfp-container .mfp-content .mfp-close:hover::before, body .mfp-w
       z-index: 2;
       height: 100%;
       width: 100%;
-      background-image: url(assets/img/hero/overly_bg.png);
+      background-image: url(../img/hero/overly_bg.png);
       background-repeat: no-repeat;
       background-size: cover;
       background-position: center; }
@@ -14433,7 +14433,7 @@ body .mfp-wrap .mfp-container .mfp-content .mfp-close:hover::before, body .mfp-w
     color: #9a9a9a;
     letter-spacing: -0.03em;
     text-transform: uppercase;
-    background-image: url("assets/img/footer/text_bg.jpg");
+    background-image: url("../img/footer/text_bg.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
